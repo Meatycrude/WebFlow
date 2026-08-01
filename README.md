@@ -1,4 +1,4 @@
-# 🕸️ The Ultimate Webflow Masterclass & Reference Guide
+# 🕸️ The Ultimate Webflow Masterclass 
 
 Welcome to the ultimate repository for mastering **Webflow**. Webflow is a professional visual design and development platform that translates your canvas designs into clean, production-ready HTML, CSS, and JavaScript. 
 
