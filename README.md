@@ -28,7 +28,7 @@ When you open Webflow, you are looking at a visual representation of your code. 
     *   **Add Panel (+):** Your toolbox. Contains layout elements, typography, forms, and components.
     *   **Navigator (Z):** The tree structure of your HTML. This is your structural roadmap. If your elements aren't nested correctly here, your site will break.
     *   **Pages Panel (P):** Manage static pages, utility pages (404, password protection), and dynamic CMS templates.
-    *   **CMS Panel:** Where you design and structure databases for blogs, portfolios, or team pages.
+    *   **CMS Panel:** Where you design and structure databases for blogs, portfolios, or team pages.,
 *   **Right Toolbar (The Style Panel):**
     *   **Style (S):** Your CSS control deck. Layout, spacing, size, typography, backgrounds, borders, and effects.
     *   **Element Settings (D):** Configure specific element properties (IDs, link destinations, source fields, image alt texts).
