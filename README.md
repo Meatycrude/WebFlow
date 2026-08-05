@@ -15,7 +15,7 @@ Unlike traditional drag-and-drop website builders that bloat your code, Webflow 
 6. 🗄️ Webflow CMS (Content Management System)
 7. ⚡ Interactions & Animations
 8. ⚙️ SEO, Hosting, & Custom Code
-9. 📋 How to Clone & Use This Repository Resource
+9. 📋 How to Clone & Use This Repository Resourc
 10. 🏗️ Practice Project Blueprint
 
 ---
