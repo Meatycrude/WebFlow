@@ -42,7 +42,7 @@ When you open Webflow, you are looking at a visual representation of your code. 
 Every single element on a webpage is a rectangular box. Even if an element looks like a circle, its outer bounding box is a square.
 
 
-*   **Content:** The actual image, text, or nested box.
+*   **Content:** The actual image,  or nested box.
 *   **Padding:** The breathing room **inside** the element's box (pushes content inward).
 *   **Border:** The edge outline of the box.
 *   **Margin:** The physical spacing **outside** the element's box (pushes adjacent boxes away).
